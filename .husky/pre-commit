@@ -1,0 +1,8 @@
+#!/bin/sh
+"$(dirname "$0")/_/husky.sh"
+
+echo "🏴󠁩󠁤󠁪󠁷󠁿 Type checking..."
+npx tsc --noEmit
+
+echo "🔍 Linting staged files..."
+npx lint-staged --concurrent false
